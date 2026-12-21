@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Nested Table</title>
+
+    <style>
+        .container {
+            overflow-x: auto;
+        }
+
+        table {
+            border-collapse: collapse;
+        }
+
+        td, th {
+            border: 1px solid black;
+            padding: 10px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+
+        <table>
+            <tr>
+                <th>Day</th>
+                <th>Batch Details</th>
+                <th>Room</th>
+            </tr>
+
+            <tr>
+                <td>Friday</td>
+
+                <td>
+                    <table>
+                        <tr>
+                            <th>Batch</th>
+                            <th>System</th>
+                        </tr>
+
+                        <tr>
+                            <td>A1</td>
+                            <td>PC 1-20</td>
+                        </tr>
+                    </table>
+                </td>
+
+                <td>Lab 2</td>
+            </tr>
+        </table>
+
+    </div>
+
+</body>
+</html>
