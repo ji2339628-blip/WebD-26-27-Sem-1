@@ -1,0 +1,104 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Image Gallery</title>
+
+    <style>
+        body {
+            background-color: lightblue;
+            text-align: center;
+            font-family: Arial;
+        }
+
+        h1 {
+            color: darkblue;
+        }
+
+        .gallery {
+            display: grid;
+            grid-template-columns: auto auto auto auto;
+            grid-gap: 15px;
+        }
+
+        .image {
+            background-color: white;
+            padding: 10px;
+            border-radius: 10px;
+            box-shadow: 2px 2px 5px gray;
+        }
+
+        img {
+            width: 100%;
+            height: 150px;
+            object-fit: cover;
+            border-radius: 5px;
+        }
+
+        .image:hover {
+            transform: scale(1.05);
+        }
+
+        footer {
+            background-color: darkblue;
+            color: white;
+            padding: 10px;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>My Image Gallery</h1>
+
+    <div class="gallery">
+
+        <div class="image">
+            <img src="nature image 1.webp">
+            <p>Beautiful Nature</p>
+        </div>
+
+        <div class="image">
+            <img src="technology image 1.webp">
+            <p>Technology</p>
+        </div>
+
+        <div class="image">
+            <img src="nature image 2.webp">
+            <p>Lake View</p>
+        </div>
+        
+        <div class="image">
+            <img src="travel image 1.webp">
+            <p>Travel</p>
+        </div>
+
+        <div class="image">
+            <img src="education image 1.webp">
+            <p>Education</p>
+        </div>
+
+        <div class="image">
+            <img src="travel image 2.webp">
+            <p>Mountains</p>
+        </div>
+
+        <div class="image">
+            <img src="technology image 2.webp">
+            <p>AI Generation</p>
+        </div>
+
+        <div class="image">
+            <img src="education image 2.webp">
+            <p>Learning</p>
+        </div>
+
+    </div>
+
+    <footer>
+        <p>© 2026 My Image Gallery by Jatin Kumar</p>
+    </footer>
+
+</body>
+</html>
