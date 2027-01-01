@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>TaskFlow - Student Productivity</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #e9eefb;
+            color: #17214a;
+            margin: 0;
+        }
+
+        header, footer {
+            background: #17214a;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+
+        nav {
+            background: white;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 20px;
+            padding: 10px;
+        }
+
+        nav a {
+            color: #17214a;
+            font-weight: bold;
+            text-decoration: none;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        .box {
+            background: white;
+            max-width: 600px;
+            margin: 20px auto;
+            padding: 20px;
+            border-radius: 10px;
+        }
+
+        input:checked + span {
+            text-decoration: line-through;
+            color: gray;
+        }
+
+        progress {
+            width: 100%;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            text-align: center;
+        }
+
+        th, td {
+            border: 1px solid #9aa8d0;
+            padding: 8px;
+        }
+
+        th {
+            background: #ffd84d;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>TaskFlow</h1>
+        <p>Plan your day, finish your tasks.</p>
+    </header>
+
+    <nav>
+        <a href="#tasks">My Tasks</a>
+        <a href="#plan">Study Plan</a>
+        <a href="#timetable">Timetable</a>
+        <a href="#progress">Progress</a>
+    </nav>
+
+    <div class="box" id="tasks">
+        <h2>My Tasks</h2>
+        <p><label><input type="checkbox"> <span>Complete Web D assignment</span></label></p>
+        <p><label><input type="checkbox"> <span>Revise Maths</span></label></p>
+        <p><label><input type="checkbox"> <span>Learn HTML & CSS</span></label></p>
+    </div>
+
+    <div class="box" id="plan">
+        <h2>Study Plan</h2>
+        <ol>
+            <li>Study for 25 minutes</li>
+            <li>Take a 5 minute break</li>
+            <li>Repeat 4 times</li>
+        </ol>
+    </div>
+
+    <div class="box" id="timetable">
+        <h2>Daily Timetable</h2>
+        <table>
+            <tr>
+                <th>Time</th>
+                <th>Monday</th>
+                <th>Tuesday</th>
+                <th>Wednesday</th>
+            </tr>
+            <tr>
+                <td>9:00</td>
+                <td>Web D</td>
+                <td>Maths</td>
+                <td>Physics</td>
+            </tr>
+            <tr>
+                <td>11:00</td>
+                <td>Maths</td>
+                <td>Web D</td>
+                <td>BEE Lab</td>
+            </tr>
+            <tr>
+                <td>2:00</td>
+                <td>Library</td>
+                <td>Physics Lab</td>
+                <td>BEE</td>
+            </tr>
+        </table>
+    </div>
+
+    <div class="box" id="progress">
+        <h2>Study Progress</h2>
+        <p>Web D: 70%</p>
+        <progress value="70" max="100"></progress>
+        <p>Maths: 50%</p>
+        <progress value="50" max="100"></progress>
+        <p>Physics: 30%</p>
+        <progress value="30" max="100"></progress>
+    </div>
+
+    <footer>TaskFlow - Made for students</footer>
+</body>
+</html>
